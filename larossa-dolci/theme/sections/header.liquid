@@ -1,0 +1,17 @@
+<div class="announce">{{ section.settings.announcement }}</div>
+<header class="site-header"><div class="wrap">
+  <button class="menu-toggle" aria-expanded="false" data-menu-toggle>Menu</button>
+  <nav class="nav" aria-label="Main" style="grid-column:1;grid-row:1" data-nav>
+    <a href="{{ routes.all_products_collection_url }}">Shop</a>
+    <a href="{{ routes.root_url }}#story">Our Story</a>
+    <a href="{{ routes.root_url }}#events">Weddings &amp; Events</a>
+    <a href="{{ routes.root_url }}#contact">Contact</a>
+  </nav>
+  <a class="logo" href="{{ routes.root_url }}" aria-label="{{ shop.name }}"><img src="{{ 'wordmark-red.svg' | asset_url }}" alt="{{ shop.name }}" width="179" height="64"></a>
+  <div class="hdr-right"><a href="{{ routes.cart_url }}"><span class="lbl">Your order</span><span class="cart-count" data-cart-count>{{ cart.item_count }}</span></a></div>
+</div></header>
+{% schema %}
+{ "name": "Header", "settings": [
+  { "type": "text", "id": "announcement", "label": "Announcement bar", "default": "Pickup only · Greece or Pittsford · Please order 7–10 days ahead" }
+] }
+{% endschema %}

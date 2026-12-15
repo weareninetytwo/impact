@@ -1,0 +1,211 @@
+{
+  "_note": "Prices come from Mandy's current Jotform and are NOT confirmed. Use with productSet (one call per product). Pounds-based pricing is coming after the holidays.",
+  "products": [
+    {
+      "title": "Signature Cookie Boxes",
+      "handle": "signature-cookie-boxes",
+      "descriptionHtml": "<p>A collection of our favorite Italian cookies, handcrafted using cherished family recipes. Perfect for Sunday dinners, sharing with loved ones or enjoying along side a cup of coffee.</p>",
+      "vendor": "La Rossa Dolci",
+      "productType": "Cookies",
+      "status": "ACTIVE",
+      "tags": [
+        "cookies",
+        "pickup-only"
+      ],
+      "productOptions": [
+        {
+          "name": "Size",
+          "values": [
+            {
+              "name": "Little La Rossa (1 dozen)"
+            },
+            {
+              "name": "The Sunday Dinner Box (2 dozen)"
+            },
+            {
+              "name": "The Classic Box (3 dozen)"
+            },
+            {
+              "name": "Mangia, Mangia! (4 dozen)"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Little La Rossa (1 dozen)"
+            }
+          ],
+          "price": "18.00",
+          "inventoryPolicy": "CONTINUE"
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "The Sunday Dinner Box (2 dozen)"
+            }
+          ],
+          "price": "34.00",
+          "inventoryPolicy": "CONTINUE"
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "The Classic Box (3 dozen)"
+            }
+          ],
+          "price": "48.00",
+          "inventoryPolicy": "CONTINUE"
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Mangia, Mangia! (4 dozen)"
+            }
+          ],
+          "price": "64.00",
+          "inventoryPolicy": "CONTINUE"
+        }
+      ]
+    },
+    {
+      "title": "Party Trays",
+      "handle": "party-trays",
+      "descriptionHtml": "<p>Beautifully arranged assortments of our signature cookies, made for gathering around the table. Perfect for holidays, birthdays, showers and life’s special celebrations!</p>",
+      "vendor": "La Rossa Dolci",
+      "productType": "Cookies",
+      "status": "ACTIVE",
+      "tags": [
+        "cookies",
+        "pickup-only"
+      ],
+      "productOptions": [
+        {
+          "name": "Size",
+          "values": [
+            {
+              "name": "Small (serves 10–15)"
+            },
+            {
+              "name": "Medium (serves 20–25)"
+            },
+            {
+              "name": "Large (serves 30–40)"
+            },
+            {
+              "name": "Grande (serves 45–65)"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Small (serves 10–15)"
+            }
+          ],
+          "price": "40.00",
+          "inventoryPolicy": "CONTINUE"
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Medium (serves 20–25)"
+            }
+          ],
+          "price": "55.00",
+          "inventoryPolicy": "CONTINUE"
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Large (serves 30–40)"
+            }
+          ],
+          "price": "75.00",
+          "inventoryPolicy": "CONTINUE"
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Grande (serves 45–65)"
+            }
+          ],
+          "price": "100.00",
+          "inventoryPolicy": "CONTINUE"
+        }
+      ]
+    },
+    {
+      "title": "Gift Boxes",
+      "handle": "gift-boxes",
+      "descriptionHtml": "<p>Thoughtfully packaged and filled with a little taste of nostalgia. Our signature gift boxes are a sweet way to celebrate, express gratitude or share a piece of Italian tradition with someone you love.</p>",
+      "vendor": "La Rossa Dolci",
+      "productType": "Cookies",
+      "status": "ACTIVE",
+      "tags": [
+        "cookies",
+        "pickup-only"
+      ],
+      "productOptions": [
+        {
+          "name": "Size",
+          "values": [
+            {
+              "name": "The Piccolo Box (6 cookies)"
+            },
+            {
+              "name": "Little La Rossa Gift Box (1 dozen)"
+            },
+            {
+              "name": "The Grande Gift Box (2 dozen)"
+            }
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "The Piccolo Box (6 cookies)"
+            }
+          ],
+          "price": "10.00",
+          "inventoryPolicy": "CONTINUE"
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "Little La Rossa Gift Box (1 dozen)"
+            }
+          ],
+          "price": "20.00",
+          "inventoryPolicy": "CONTINUE"
+        },
+        {
+          "optionValues": [
+            {
+              "optionName": "Size",
+              "name": "The Grande Gift Box (2 dozen)"
+            }
+          ],
+          "price": "36.00",
+          "inventoryPolicy": "CONTINUE"
+        }
+      ]
+    }
+  ]
+}

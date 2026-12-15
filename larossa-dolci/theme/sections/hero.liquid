@@ -1,0 +1,19 @@
+<section class="hero"><div class="wrap"><div>
+  <p class="eyebrow">{{ section.settings.eyebrow }}</p>
+  <h1 class="tagline">{{ section.settings.tagline }}</h1>
+  <p class="lede">{{ section.settings.lede }}</p>
+  <div class="cta"><a class="btn" href="{{ routes.all_products_collection_url }}">Order cookies</a><a class="btn ghost" href="#story">Our story</a></div>
+</div>
+<div class="hero-art">
+  {% if section.settings.image != blank %}{{ section.settings.image | image_url: width: 900 | image_tag: class: 'badge', alt: shop.name, loading: 'eager' }}
+  {% else %}<img class="badge" src="{{ 'badge.png' | asset_url }}" alt="{{ shop.name }} — Grandma Brenda, “Red”" width="430" height="420">{% endif %}
+</div></div></section>
+<div class="scallop-bottom"></div>
+{% schema %}
+{ "name": "Hero", "settings": [
+  { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "La Rossa Dolci · Western New York" },
+  { "type": "text", "id": "tagline", "label": "Tagline", "default": "From our family table to yours" },
+  { "type": "textarea", "id": "lede", "label": "Intro", "default": "Traditional homemade Italian-American cookies, baked with love from Nonna’s kitchen." },
+  { "type": "image_picker", "id": "image", "label": "Image (default: badge logo)" }
+], "presets": [{ "name": "Hero" }] }
+{% endschema %}

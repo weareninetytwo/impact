@@ -1,0 +1,27 @@
+{%- comment -%} Product block with variant radios, flavor picks, notes, qty. Params: product {%- endcomment -%}
+{%- assign form_id = 'pf-' | append: product.id -%}
+<div class="prod-body">
+  <h2><a href="{{ product.url }}" style="text-decoration:none;color:inherit">{{ product.title }}</a></h2>
+  <div>{{ product.description }}</div>
+  {%- form 'product', product, id: form_id, data-flavor-form: true -%}
+    <div class="opts" role="radiogroup" aria-label="Size">
+      {%- for variant in product.variants -%}
+        <label class="opt"><span class="l">
+          <input type="radio" name="id" value="{{ variant.id }}" {% if forloop.first %}checked{% endif %}{% unless variant.available %} disabled{% endunless %}>
+          <span class="n">{{ variant.option1 }}</span>
+        </span><span class="pr">{{ variant.price | money_without_trailing_zeros }}</span></label>
+      {%- endfor -%}
+    </div>
+    <fieldset class="flav"><legend>Your favorites (optional)</legend><div class="grid">
+      {%- assign flavor_names = 'Brenda’s Biscotti|Butter (Vanilla / Chocolate)|Cantucci|Vanilla Twists|Sesame|Lemon|Pizzelles|Chocolate Meatballs' | split: '|' -%}
+      {%- for name in flavor_names -%}
+        <label><input type="checkbox" data-flavor value="{{ name }}">{{ name }}</label>
+      {%- endfor -%}
+    </div></fieldset>
+    <input type="hidden" name="properties[Favorites]" value="" data-flavor-out>
+    <div class="field"><label class="t" for="note-{{ product.id }}">Notes</label>
+      <textarea id="note-{{ product.id }}" name="properties[Notes]" placeholder="e.g. vanilla butter cookies, almond cantucci, allergies"></textarea>
+      <p class="help">We’ll balance the assortment around your picks.</p></div>
+    <div class="qty"><input type="number" name="quantity" min="1" value="1" aria-label="Quantity"><button class="btn" type="submit">Add to order</button></div>
+  {%- endform -%}
+</div>

@@ -1,0 +1,5 @@
+<section class="band"><div class="wrap">
+  <h1>Search</h1>
+  <form action="{{ routes.search_url }}" method="get"><input type="text" name="q" value="{{ search.terms | escape }}" placeholder="Search cookies"><button class="btn" style="margin-top:12px">Search</button></form>
+  {% for item in search.results %}<p><a href="{{ item.url }}">{{ item.title }}</a></p>{% endfor %}
+</div></section>

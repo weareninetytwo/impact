@@ -1,0 +1,14 @@
+<section class="page-head"><p class="eyebrow">Shop</p><h1>{{ collection.title | default: 'Boxes, trays & gifts' }}</h1>
+<p>Add as many as you like to one order, then choose your pickup day. Pickup only, with 7–10 days’ notice.</p></section>
+{%- for product in collection.products -%}
+  <section class="prod" id="{{ product.handle }}"><div class="wrap">
+    <div class="ph">{% render 'placeholder-ph', product: product %}</div>
+    {% render 'product-form', product: product %}
+  </div></section>
+{%- endfor -%}
+<section class="band center"><div class="wrap"><h2>Weddings &amp; special events</h2>
+<p style="max-width:620px;margin:0 auto 1.2em">Bring a touch of Italian-American tradition to your celebration with our handcrafted cookies. From beautifully arranged tables, to thoughtful guest favors, we help make your special occasion sweeter!</p>
+<a class="btn" href="tel:5857327135">Call or text 585.732.7135</a></div></section>
+{% schema %}
+{ "name": "Shop collection", "settings": [] }
+{% endschema %}

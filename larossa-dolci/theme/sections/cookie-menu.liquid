@@ -1,0 +1,18 @@
+<section class="band" style="background:var(--blush)"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2><p>{{ section.settings.text }}</p></div>
+  <div class="menu-list">
+    {%- for block in section.blocks -%}
+      <div class="menu-item" {{ block.shopify_attributes }}><h3>{{ block.settings.name }}{% if block.settings.fav %}<span class="fav">Fan favorite</span>{% endif %}</h3><p>{{ block.settings.text }}</p></div>
+    {%- endfor -%}
+  </div>
+  <p class="menu-foot">Call or text for special orders: <a href="tel:5857327135"><b>585.732.7135</b></a></p>
+</div></section>
+{% schema %}
+{ "name": "Cookie menu", "settings": [
+  { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "The cookies" },
+  { "type": "text", "id": "heading", "label": "Heading", "default": "Our menu" },
+  { "type": "text", "id": "text", "label": "Text", "default": "Each one a family recipe, baked in small batches." }
+], "blocks": [{ "type": "cookie", "name": "Cookie", "settings": [
+  { "type": "text", "id": "name", "label": "Name" }, { "type": "textarea", "id": "text", "label": "Description" }, { "type": "checkbox", "id": "fav", "label": "Fan favorite", "default": false }
+] }], "presets": [{ "name": "Cookie menu" }] }
+{% endschema %}

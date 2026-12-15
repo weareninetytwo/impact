@@ -1,0 +1,14 @@
+<section class="band events" id="events"><div class="wrap">
+  <div><p class="eyebrow">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2><p>{{ section.settings.text }}</p></div>
+  <div><a class="btn" href="tel:{{ section.settings.phone | remove: '.' }}">Call or text {{ section.settings.phone }}</a>
+  {% if section.settings.email != blank %}<p style="margin-top:14px;font-size:18px">or email <a style="color:#fff" href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></p>{% endif %}</div>
+</div></section>
+{% schema %}
+{ "name": "Weddings & events", "settings": [
+  { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Weddings & special events" },
+  { "type": "text", "id": "heading", "label": "Heading", "default": "Make your celebration sweeter" },
+  { "type": "textarea", "id": "text", "label": "Text", "default": "Bring a touch of Italian-American tradition to your celebration with our handcrafted cookies. From beautifully arranged tables, to thoughtful guest favors, we help make your special occasion sweeter!" },
+  { "type": "text", "id": "phone", "label": "Phone", "default": "585.732.7135" },
+  { "type": "text", "id": "email", "label": "Email", "default": "acarpitella@outlook.com" }
+], "presets": [{ "name": "Weddings & events" }] }
+{% endschema %}

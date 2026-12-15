@@ -1,0 +1,20 @@
+<footer class="site-footer" id="contact"><div class="wrap"><div class="cols">
+  <div><img class="fl" src="{{ 'wordmark-red.svg' | asset_url }}" alt="{{ shop.name }}" width="233" height="88">
+    <p class="script" style="font-size:30px;margin:0 0 6px">{{ section.settings.tagline }}</p>
+    <p>{{ section.settings.bio }}</p></div>
+  <div><h4>Pickup</h4><p>Pickup only, in <b>Greece</b> or <b>Pittsford</b>, New York. We confirm your day, time and location by email.</p><p>Please order 7–10 days ahead.</p></div>
+  <div><h4>Special orders</h4><ul>
+    <li>Call or text <a href="tel:{{ section.settings.phone | remove: '.' }}">{{ section.settings.phone }}</a></li>
+    {% if section.settings.instagram != blank %}<li><a href="{{ section.settings.instagram }}">@LaRossaDolci</a></li>{% endif %}
+    {% if section.settings.email != blank %}<li><a href="mailto:{{ section.settings.email }}">{{ section.settings.email }}</a></li>{% endif %}
+  </ul></div>
+</div><div class="fine">© {{ 'now' | date: '%Y' }} {{ shop.name }} · Mother-daughter owned · Made with love in Western New York</div></div></footer>
+{% schema %}
+{ "name": "Footer", "settings": [
+  { "type": "text", "id": "tagline", "label": "Tagline", "default": "From our family table to yours" },
+  { "type": "text", "id": "bio", "label": "Short bio", "default": "Traditional homemade Italian-American cookies." },
+  { "type": "text", "id": "phone", "label": "Phone", "default": "585.732.7135" },
+  { "type": "url", "id": "instagram", "label": "Instagram link", "default": "https://instagram.com/larossadolci" },
+  { "type": "text", "id": "email", "label": "Contact email", "default": "acarpitella@outlook.com" }
+] }
+{% endschema %}

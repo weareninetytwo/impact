@@ -1,0 +1,148 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {}
+    },
+    "shop": {
+      "type": "shop-cards",
+      "settings": {
+        "collection": "all"
+      }
+    },
+    "menu": {
+      "type": "cookie-menu",
+      "blocks": {
+        "c1": {
+          "type": "cookie",
+          "settings": {
+            "name": "Brenda’s Biscotti",
+            "text": "Soft texture family recipe. Includes almonds.",
+            "fav": true
+          }
+        },
+        "c2": {
+          "type": "cookie",
+          "settings": {
+            "name": "Butter (Vanilla / Chocolate)",
+            "text": "Light, delicate Italian-style cookies available in vanilla or chocolate.",
+            "fav": false
+          }
+        },
+        "c3": {
+          "type": "cookie",
+          "settings": {
+            "name": "Cantucci",
+            "text": "Traditional twice-baked biscuits made with almonds or chocolate, or without gluten.",
+            "fav": false
+          }
+        },
+        "c4": {
+          "type": "cookie",
+          "settings": {
+            "name": "Vanilla Twists",
+            "text": "Plain vanilla cookie dusted with powdered sugar. Pairs best with coffee.",
+            "fav": false
+          }
+        },
+        "c5": {
+          "type": "cookie",
+          "settings": {
+            "name": "Sesame",
+            "text": "Light and crisp exterior with a rich nutty flavor. A simple, old-world classic.",
+            "fav": false
+          }
+        },
+        "c6": {
+          "type": "cookie",
+          "settings": {
+            "name": "Lemon",
+            "text": "Soft cookie infused with bright lemon flavor and finished with glaze.",
+            "fav": false
+          }
+        },
+        "c7": {
+          "type": "cookie",
+          "settings": {
+            "name": "Pizzelles",
+            "text": "Classic Italian wafer made from a generations-old recipe.",
+            "fav": false
+          }
+        },
+        "c8": {
+          "type": "cookie",
+          "settings": {
+            "name": "Chocolate Meatballs",
+            "text": "Soft, rich chocolate cookies finished with a delicate sweet glaze. Our family’s take on this Italian-American classic.",
+            "fav": false
+          }
+        }
+      },
+      "block_order": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8"
+      ]
+    },
+    "story": {
+      "type": "story",
+      "settings": {}
+    },
+    "steps": {
+      "type": "steps",
+      "blocks": {
+        "s1": {
+          "type": "step",
+          "settings": {
+            "title": "Build your order",
+            "text": "Mix boxes, trays and gifts in one cart."
+          }
+        },
+        "s2": {
+          "type": "step",
+          "settings": {
+            "title": "Pick your day",
+            "text": "Choose a pickup day, morning or evening, and Greece or Pittsford."
+          }
+        },
+        "s3": {
+          "type": "step",
+          "settings": {
+            "title": "We confirm",
+            "text": "You’ll get an email confirming your day, time and location."
+          }
+        },
+        "s4": {
+          "type": "step",
+          "settings": {
+            "title": "Pick up & enjoy",
+            "text": "Pay by card or Apple Pay online, or cash at pickup."
+          }
+        }
+      },
+      "block_order": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ]
+    },
+    "events": {
+      "type": "events",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "shop",
+    "menu",
+    "story",
+    "steps",
+    "events"
+  ]
+}

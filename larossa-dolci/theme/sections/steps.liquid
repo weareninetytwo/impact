@@ -1,0 +1,13 @@
+<section class="band" style="background:var(--blush)"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2></div>
+  <div class="steps">{%- for block in section.blocks -%}<div class="step" {{ block.shopify_attributes }}><h3>{{ block.settings.title }}</h3><p>{{ block.settings.text }}</p></div>{%- endfor -%}</div>
+  <p class="notice">{{ section.settings.notice }}</p>
+</div></section>
+{% schema %}
+{ "name": "How it works", "settings": [
+  { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "How it works" },
+  { "type": "text", "id": "heading", "label": "Heading", "default": "Ordering, simply" },
+  { "type": "richtext", "id": "notice", "label": "Notice", "default": "<p><b>Pickup only.</b> We bake to order and need <b>7–10 days’ notice</b>. Need something sooner or something special? Call or text 585.732.7135.</p>" }
+], "blocks": [{ "type": "step", "name": "Step", "settings": [{ "type": "text", "id": "title", "label": "Title" }, { "type": "textarea", "id": "text", "label": "Text" }] }],
+"max_blocks": 4, "presets": [{ "name": "How it works" }] }
+{% endschema %}

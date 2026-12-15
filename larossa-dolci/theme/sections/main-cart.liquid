@@ -1,0 +1,44 @@
+<section class="page-head"><p class="eyebrow">Your order</p><h1>Almost there</h1><p>Review your order, then tell us when and where you’d like to pick it up.</p></section>
+<div class="wrap">
+{%- if cart.item_count == 0 -%}
+  <div class="center" style="padding:60px 0"><p>Your order is empty.</p><a class="btn" href="{{ routes.all_products_collection_url }}">Browse the cookies</a></div>
+{%- else -%}
+<form action="{{ routes.cart_url }}" method="post" id="cart-form" class="cart-grid" novalidate>
+  <div>
+    {%- for item in cart.items -%}
+      <div class="cart-line">
+        <div><div class="nm">{{ item.variant.title }}</div>
+          <div class="meta">{{ item.product.title }}
+          {%- for p in item.properties -%}{%- if p.last != blank -%}<br>{{ p.first }}: {{ p.last }}{%- endif -%}{%- endfor -%}</div>
+          <a class="rm" href="{{ item.url_to_remove }}" style="color:var(--red)">Remove</a></div>
+        <input type="number" name="updates[]" min="0" value="{{ item.quantity }}" aria-label="Quantity for {{ item.title | escape }}">
+        <div class="nm">{{ item.final_line_price | money_without_trailing_zeros }}</div>
+      </div>
+    {%- endfor -%}
+  </div>
+  <div class="panel"><h3>Pickup details</h3>
+    <div class="field"><label class="t" for="pdate">Preferred pickup day</label>
+      <input type="date" id="pdate" name="attributes[Pickup date]" value="{{ cart.attributes['Pickup date'] }}" required data-min-days="7">
+      <p class="help">We need 7–10 days’ notice. We’ll confirm the exact day by email.</p>
+      <p class="err" id="derr" role="alert">Please choose a day at least 7 days from today.</p></div>
+    <div class="field"><span class="t" style="display:block;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--red);margin-bottom:6px">Morning or evening</span>
+      <div class="radios">
+        <label><input type="radio" name="attributes[Pickup window]" value="Morning" required {% if cart.attributes['Pickup window'] == 'Morning' %}checked{% endif %}>Morning</label>
+        <label><input type="radio" name="attributes[Pickup window]" value="Evening" {% if cart.attributes['Pickup window'] == 'Evening' %}checked{% endif %}>Evening</label></div></div>
+    <div class="field"><span class="t" style="display:block;font-size:13px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:var(--red);margin-bottom:6px">Pickup location</span>
+      <div class="radios">
+        <label><input type="radio" name="attributes[Pickup location]" value="Greece" required {% if cart.attributes['Pickup location'] == 'Greece' %}checked{% endif %}>Greece</label>
+        <label><input type="radio" name="attributes[Pickup location]" value="Pittsford" {% if cart.attributes['Pickup location'] == 'Pittsford' %}checked{% endif %}>Pittsford</label></div>
+      <p class="help">Pickup only. We’ll email the exact address with your confirmation.</p></div>
+    <div class="field"><label class="t" for="onote">Anything else?</label><textarea id="onote" name="note" placeholder="Occasion, allergies, questions">{{ cart.note }}</textarea></div>
+    <div class="total-row"><span>Subtotal</span><span>{{ cart.total_price | money_without_trailing_zeros }}</span></div>
+    <p class="help">Pay by card or Apple Pay at checkout. Cash at pickup is available, just ask.</p>
+    <button class="btn" type="submit" name="checkout" style="width:100%;margin:10px 0 10px">Checkout</button>
+    <button class="btn ghost" type="submit" name="update" style="width:100%;margin:0 0 16px">Update order</button>
+  </div>
+</form>
+{%- endif -%}
+</div>
+{% schema %}
+{ "name": "Cart", "settings": [] }
+{% endschema %}
