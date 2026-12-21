@@ -1,19 +1,19 @@
-<section class="band"><div class="wrap">
-  <div class="sec-head"><p class="eyebrow">{{ section.settings.eyebrow }}</p><h2>{{ section.settings.heading }}</h2><p>{{ section.settings.text }}</p></div>
+<section class="band" id="shop"><div class="wrap">
+  <div class="sec-head reveal"><span class="script">{{ section.settings.script }}</span><p class="eyebrow">{{ section.settings.eyebrow }}</p><p>{{ section.settings.text }}</p></div>
   <div class="cards">
     {%- for product in collections[section.settings.collection].products -%}
-      <a class="card" href="{{ product.url }}"><div class="ph">{% render 'placeholder-ph', product: product %}</div>
+      <a class="card reveal" href="{{ product.url }}"><div class="boxlid">{% render 'box-lid', product: product %}</div>
       <div class="body"><h3>{{ product.title }}</h3><p>{{ product.description | strip_html | truncate: 220 }}</p>
       <span class="price">From {{ product.price_min | money_without_trailing_zeros }}</span></div></a>
     {%- endfor -%}
-    <a class="card" href="#events"><div class="ph"><img class="soon" src="{{ 'wordmark-red.svg' | asset_url }}" alt="" width="300" height="107"><span class="tag">Photo coming soon</span></div>
+    <a class="card reveal" href="#events"><div class="boxlid">{% render 'box-lid' %}</div>
     <div class="body"><h3>Weddings &amp; Special Events</h3><p>{{ section.settings.events_text }}</p><span class="price">Inquire</span></div></a>
   </div>
 </div></section>
 {% schema %}
 { "name": "Shop cards", "settings": [
+  { "type": "text", "id": "script", "label": "Script heading", "default": "I nostri dolci" },
   { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Shop" },
-  { "type": "text", "id": "heading", "label": "Heading", "default": "Boxes, trays & gifts" },
   { "type": "text", "id": "text", "label": "Text", "default": "Mix and match everything in one order, then choose your pickup day." },
   { "type": "collection", "id": "collection", "label": "Collection" },
   { "type": "textarea", "id": "events_text", "label": "Events card text", "default": "Bring a touch of Italian-American tradition to your celebration with our handcrafted cookies. From beautifully arranged tables, to thoughtful guest favors, we help make your special occasion sweeter!" }

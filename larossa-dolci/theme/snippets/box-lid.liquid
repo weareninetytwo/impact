@@ -1,0 +1,8 @@
+{%- comment -%} Red box lid with a lace doily, or the product photo once there is one. Params: product (optional) {%- endcomment -%}
+{%- if product and product.featured_image -%}
+  {{ product.featured_image | image_url: width: 800 | image_tag: class: 'fill', alt: product.featured_image.alt | default: product.title, loading: 'lazy' }}
+{%- else -%}
+  <img class="doily-lid" src="{{ 'doily.svg' | asset_url }}" alt="" width="400" height="400">
+  <img class="lid-mark" src="{{ 'wordmark-red.svg' | asset_url }}" alt="" width="200" height="72">
+  <span class="tag">Photo coming soon</span>
+{%- endif -%}

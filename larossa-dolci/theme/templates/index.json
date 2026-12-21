@@ -4,6 +4,69 @@
       "type": "hero",
       "settings": {}
     },
+    "ticker": {
+      "type": "ticker",
+      "blocks": {
+        "t1": {
+          "type": "item",
+          "settings": {
+            "text": "Brenda’s Biscotti"
+          }
+        },
+        "t2": {
+          "type": "item",
+          "settings": {
+            "text": "Butter"
+          }
+        },
+        "t3": {
+          "type": "item",
+          "settings": {
+            "text": "Cantucci"
+          }
+        },
+        "t4": {
+          "type": "item",
+          "settings": {
+            "text": "Vanilla Twists"
+          }
+        },
+        "t5": {
+          "type": "item",
+          "settings": {
+            "text": "Sesame"
+          }
+        },
+        "t6": {
+          "type": "item",
+          "settings": {
+            "text": "Lemon"
+          }
+        },
+        "t7": {
+          "type": "item",
+          "settings": {
+            "text": "Pizzelles"
+          }
+        },
+        "t8": {
+          "type": "item",
+          "settings": {
+            "text": "Chocolate Meatballs"
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3",
+        "t4",
+        "t5",
+        "t6",
+        "t7",
+        "t8"
+      ]
+    },
     "shop": {
       "type": "shop-cards",
       "settings": {
@@ -139,6 +202,7 @@
   },
   "order": [
     "hero",
+    "ticker",
     "shop",
     "menu",
     "story",

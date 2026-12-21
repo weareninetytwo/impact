@@ -15,7 +15,7 @@
     <fieldset class="flav"><legend>Your favorites (optional)</legend><div class="grid">
       {%- assign flavor_names = 'Brenda’s Biscotti|Butter (Vanilla / Chocolate)|Cantucci|Vanilla Twists|Sesame|Lemon|Pizzelles|Chocolate Meatballs' | split: '|' -%}
       {%- for name in flavor_names -%}
-        <label><input type="checkbox" data-flavor value="{{ name }}">{{ name }}</label>
+        <label><input type="checkbox" data-flavor value="{{ name }}">{{ name | split: ' (' | first }}</label>
       {%- endfor -%}
     </div></fieldset>
     <input type="hidden" name="properties[Favorites]" value="" data-flavor-out>

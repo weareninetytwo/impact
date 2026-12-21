@@ -13,6 +13,10 @@ Client: Mandy Carpitella · Agency: ninety two · Built Dec 15, 2026
 | `preview/`, `preview-hub.html` | Static design preview (published privately as a Claude artifact) |
 
 ## Design decisions
+- Concept: a Nonna's-kitchen pasticceria, built from her inspiration. Lace doily (Alati) as the signature graphic (`theme/assets/doily.svg`, made by `tools/make_doily.py`), oval and label signage (Giuliani, Baratti & Milano, La Poesia) for headings and the menu card, red-and-cream box lids (COUCOU, L'Appartement 4F) as product tiles until real photos arrive, and a tilted family photo album for the story.
+- Navigation: centered masthead with a sticky nav bar that gains a small logo on scroll. On phones it opens a full-screen red menu in script.
+- Motion is gentle (slow doily spin, cookie ticker, fade-ins) and switches off for visitors who prefer reduced motion.
+- Italian accents ("I nostri dolci", "Il Nostro Menù", "Come ordinare", "La nostra storia") are decorative headings, each with an English line beside it.
 - Colors: exactly her four: #C4091A, #FFFFFF, #FDEAE6, #000000.
 - Type: **Pinyon Script** (accents, tagline) + **Cormorant Garamond** (everything else). Pinyon is on her own inspiration sheet and pairs with the structured serif she already uses. Both are free on Google Fonts. Swap in `theme/layout/theme.liquid` and the top of `larossa.css`.
 - Menu is exactly her new 8 items. Dropped from the old preview: Coffee Cookie Twists, Cherry Almond, Pumpkin Biscotti.

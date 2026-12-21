@@ -1,6 +1,0 @@
-{%- comment -%} Product image or "photo coming soon" tile. Params: product {%- endcomment -%}
-{%- if product.featured_image -%}
-  {{ product.featured_image | image_url: width: 800 | image_tag: class: 'fill', alt: product.featured_image.alt | default: product.title, loading: 'lazy' }}
-{%- else -%}
-  <img class="soon" src="{{ 'wordmark-red.svg' | asset_url }}" alt="" width="300" height="107"><span class="tag">Photo coming soon</span>
-{%- endif -%}
