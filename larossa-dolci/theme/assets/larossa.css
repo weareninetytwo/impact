@@ -266,6 +266,7 @@ textarea{min-height:90px;resize:vertical}
   .label{padding:44px 22px 34px}.menu-list{grid-template-columns:1fr}
   .album .wrap,.events .wrap,.prod .wrap,.cart-grid{grid-template-columns:1fr;gap:34px}
   .prod:nth-child(even) .wrap{direction:ltr}
+  .prod .boxlid{position:relative;top:auto;max-width:440px;width:100%;margin:0 auto}
   .album .copy{position:static;padding-top:0}
   .steps{grid-template-columns:1fr 1fr}
   .site-footer .cols{grid-template-columns:1fr}
