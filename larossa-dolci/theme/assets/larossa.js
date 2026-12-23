@@ -49,4 +49,12 @@
       if (!cf.reportValidity()) e.preventDefault();
     });
   }
+
+  // cart: changing a quantity updates the order right away
+  var cf2 = $('#cart-form');
+  if (cf2 && cf2.requestSubmit) {
+    $$('.cart-line input[type=number]', cf2).forEach(function (q) {
+      q.addEventListener('change', function () { cf2.requestSubmit($('[name=update]', cf2)); });
+    });
+  }
 })();
