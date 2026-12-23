@@ -74,13 +74,13 @@ p{margin:0 0 1em}
 .hero .lede{font-size:24px;max-width:30ch;margin-bottom:1.3em}
 .hero .cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .plate{position:relative;width:min(560px,92%);aspect-ratio:1;margin:0 auto}
-.plate .doily{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 10px 22px rgba(196,9,26,.2));animation:spin 240s linear infinite}
+.plate .doily{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 10px 22px rgba(196,9,26,.2));animation:spin 240s linear infinite reverse}
 .plate .badge{position:absolute;inset:17%;width:66%;height:66%;object-fit:contain}
 .seal{position:absolute;right:-3%;bottom:1%;width:33%;aspect-ratio:1;z-index:2;filter:drop-shadow(0 6px 12px rgba(0,0,0,.18))}
 .seal svg{width:100%;height:100%;overflow:visible}
 .seal .ring{transform-origin:100px 100px;animation:spin 50s linear infinite}
 .seal text.r{font:700 13.5px 'Cormorant Garamond',serif;fill:#fff;text-transform:uppercase}
-.seal text.c{font:400 44px 'Pinyon Script',cursive;fill:#fff}
+.seal text.c{font:400 38px 'Pinyon Script',cursive;fill:#fff;stroke:#C4091A;stroke-width:7px;stroke-linejoin:round;paint-order:stroke}
 .seal .disc{fill:#C4091A}
 @keyframes spin{to{transform:rotate(360deg)}}
 
