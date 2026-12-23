@@ -279,3 +279,6 @@ textarea{min-height:90px;resize:vertical}
   .ticker span{font-size:26px}
 
 }
+input[type=number]{font:20px var(--serif);padding:12px 14px;border:1px solid #d9b3ac;background:#fff;color:#000;height:50px;-moz-appearance:textfield}
+.qty input{width:88px;text-align:center;border-radius:999px}
+.cart-line input[type=number]{height:46px;padding:8px}
